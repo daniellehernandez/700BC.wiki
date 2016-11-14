@@ -1,2 +1,9 @@
 #700 BC
 ##ABOUT
+700 BC is a combat game.
+
+##DEVELOPERS
+JAY VINCE SERATO
+DANIELLE HERNANDEZ
+WINNAH GWEN ACAL
+***nothing follows***
