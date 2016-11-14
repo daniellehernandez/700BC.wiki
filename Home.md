@@ -1,2 +1,2 @@
-Welcome to the 700BC wiki!
-YEY BITCH
+#700 BC
+##ABOUT
