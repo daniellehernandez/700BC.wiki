@@ -10,4 +10,4 @@ The developers are all in their second years in college taking up BS Computer Sc
 * [Serato, Jay Vince](https://github.com/jdserato)  
 
 ##NOTE
-This project is made for a partial fulfillment to the course subject University of the Philippines Cebu: Computer Science 22 which is handled by [Nico Martin Eñego](github.com/nmenego).
+This project is made for a partial fulfillment to the course subject University of the Philippines Cebu: Computer Science 22 which is handled by [Nico Martin Eñego](https://github.com/nmenego).
